@@ -1,5 +1,3 @@
-package midterm23mic0020;
-
 public class Main {
     public static void main(String[] args) {
         int i=0;
